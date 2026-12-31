@@ -39,3 +39,14 @@ Se connecter avec l'adresse et le mot de passe choisis. L'admin crée ensuite le
 
 ## Avant remise
 Tester sur l'environnement de TP, capturer les écrans, et ajouter séparément preuves GitHub, Drive et cloud. Le code a été généré à partir des documents du projet et doit être testé localement avant toute affirmation de fonctionnement validé. Ne mettre aucun mot de passe réel dans le ZIP.
+
+## Auteurs
+- BOUKBIR Haytham
+- BOURAGBA Mehdi
+
+## Installation
+1. Copier le projet dans le dossier htdocs de XAMPP.
+2. Démarrer Apache et MySQL.
+3. Importer le fichier SQL du dossier database avec phpMyAdmin.
+4. Vérifier les paramètres de connexion dans le dossier config.
+5. Ouvrir le projet dans le navigateur via localhost.
